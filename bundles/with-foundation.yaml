@@ -1,0 +1,87 @@
+---
+bundle:
+  name: deliberate-development-complete
+  version: 1.2.0
+  description: Complete deliberate development bundle with foundation (standalone variant)
+
+includes:
+  - bundle: git+https://github.com/microsoft/amplifier-foundation@main
+  - bundle: deliberate-development:behaviors/deliberate-development
+
+agents:
+  include:
+    - deliberate-development:deliberate-planner
+    - deliberate-development:deliberate-implementer
+    - deliberate-development:deliberate-reviewer
+    - deliberate-development:deliberate-debugger
+---
+
+# Deliberate Development (Complete Standalone Bundle)
+
+This is the complete deliberate development bundle including Amplifier Foundation.
+
+**Use this when:** You want to load deliberate development as a standalone bundle without composing it into another bundle.
+
+## What's Included
+
+- **Amplifier Foundation** - Core Amplifier capabilities
+- **Deliberate Development** - Full methodology with agents and philosophy
+- **All 4 agents** - Planner, implementer, reviewer, debugger
+- **Core philosophy** - Complete context files
+- **9 recipes** - Design workflows, feature development, issue resolution, etc.
+
+## Usage
+
+### As CLI Bundle
+```bash
+amplifier run \
+  --bundle git+https://github.com/ramparte/amplifier-bundle-deliberate-development@main#subdirectory=bundles/with-foundation.yaml
+```
+
+### Composed into Your Bundle
+```yaml
+includes:
+  - bundle: git+https://github.com/ramparte/amplifier-bundle-deliberate-development@main#subdirectory=bundles/with-foundation.yaml
+```
+
+## Core Principles
+
+1. **Decompose before building** - 4-5 planning turns before implementation
+2. **Ephemeral workspaces** - Fresh environment per task
+3. **Validation-implicit** - Every implementation includes success criteria
+4. **Reflection over reaction** - Systematic thinking beats reactive coding
+5. **Systematic research** - Brainstorm FIRST with multiple agents, research SECOND
+
+## Quick Start
+
+**Design a feature:**
+```
+"Use deliberate-planner to break down authentication improvements"
+"Run the deliberate-design recipe for the caching layer"
+```
+
+**Implement with specification:**
+```
+"Use deliberate-implementer with this design specification"
+```
+
+**Review code:**
+```
+"Use deliberate-reviewer to assess the auth module"
+```
+
+**Debug systematically:**
+```
+"Use deliberate-debugger to investigate this timeout issue"
+```
+
+## Recipes Available
+
+- `deliberate-design.yaml` - Full design cycle
+- `feature-development.yaml` - Complete feature workflow
+- `issue-resolution.yaml` - Systematic debugging
+- `code-review-prep.yaml` - Pre-review analysis
+- `refactor-workflow.yaml` - Safe refactoring process
+- Plus 4 more specialized workflows
+
+@deliberate-development:context/DELIBERATE_PHILOSOPHY.md

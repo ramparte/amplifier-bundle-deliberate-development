@@ -1,0 +1,18 @@
+---
+bundle:
+  name: behavior-deliberate-awareness
+  version: 1.0.0
+  description: Thin awareness pointer for deliberate development methodology (discovery layer)
+
+context:
+  include:
+    - deliberate-development:context/deliberate-awareness.md
+---
+
+# Deliberate Development Awareness
+
+This is a lightweight discovery pointer (not the full methodology).
+
+For the complete capability, include:
+- `deliberate-development:behaviors/deliberate-development` (main behavior)
+- Or compose the full `deliberate-development` bundle

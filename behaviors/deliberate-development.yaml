@@ -1,0 +1,53 @@
+---
+bundle:
+  name: behavior-deliberate-development
+  version: 1.0.0
+  description: Core deliberate development behavior - packages agents and philosophy for reusable composition
+
+# This is the MAIN behavior that packages the core deliberate development capability.
+# Include this to get the full methodology without mode-specific overlays.
+
+agents:
+  include:
+    - deliberate-development:deliberate-planner
+    - deliberate-development:deliberate-implementer
+    - deliberate-development:deliberate-reviewer
+    - deliberate-development:deliberate-debugger
+
+context:
+  include:
+    - deliberate-development:context/DELIBERATE_PHILOSOPHY.md
+    - deliberate-development:context/REVIEW_PRINCIPLES.md
+    - deliberate-development:context/ISSUE_HANDLING.md
+---
+
+# Deliberate Development
+
+This behavior provides the core deliberate development methodology:
+
+**Philosophy**: Decomposition-first thinking with 4-5 planning turns before implementation.
+
+**Available Agents**:
+- `deliberate-planner` - Analysis and design planning
+- `deliberate-implementer` - Thoughtful, specification-based implementation
+- `deliberate-reviewer` - Code quality and architecture review
+- `deliberate-debugger` - Systematic debugging with hypothesis-driven approach
+
+**When to Use**:
+- Complex features requiring careful design
+- Systematic problem decomposition
+- Quality-focused implementation workflows
+
+**Core Principles**:
+1. Decompose before building (4-5 planning turns)
+2. Ephemeral workspaces (fresh environment per task)
+3. Validation-implicit (every implementation includes success criteria)
+4. Reflection over reaction (systematic thinking beats reactive coding)
+
+For mode-specific workflows:
+- Add `deliberate-development:behaviors/planning-mode` for planning restrictions
+- Add `deliberate-development:behaviors/research-mode` for token-liberal research
+
+For complete workflows, see recipes:
+- `deliberate-design.yaml` - Full design cycle
+- `feature-development.yaml` - Complete feature workflow

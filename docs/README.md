@@ -48,26 +48,95 @@ amplifier run --bundle ./deliberate-development
 5. **Generalize when patterns appear** - Look for "what else" opportunities
 6. **Systematic research** - Brainstorm FIRST with multiple agents, research SECOND. Organize by topic, iterate deeply, spend tokens liberally
 
+## Composition Patterns
+
+This bundle supports multiple composition patterns for different use cases:
+
+### Pattern 1: Light Discovery (Recommended for Defaults)
+
+**Use case:** Make users aware the methodology exists without loading heavy docs.
+
+```yaml
+# In your default bundle (e.g., amplifier-dev)
+includes:
+  - bundle: foundation
+  - bundle: git+https://github.com/ramparte/amplifier-bundle-deliberate-development@main#subdirectory=behaviors/deliberate-awareness.yaml
+```
+
+**Result:** ~150 token awareness pointer. Users know the methodology exists and can delegate to agents or run recipes when needed.
+
+### Pattern 2: Full Methodology (Opt-In)
+
+**Use case:** Users who want the complete methodology in every session.
+
+```yaml
+# In your bundle
+includes:
+  - bundle: foundation
+  - bundle: git+https://github.com/ramparte/amplifier-bundle-deliberate-development@main
+```
+
+**Result:** All 4 agents, core philosophy, and recipes available immediately.
+
+### Pattern 3: Specific Capabilities
+
+**Use case:** Cherry-pick just the agents or behaviors you want.
+
+```yaml
+# Just the core capability
+includes:
+  - bundle: foundation
+  - bundle: git+https://github.com/ramparte/amplifier-bundle-deliberate-development@main#subdirectory=behaviors/deliberate-development.yaml
+
+# Or just planning mode
+includes:
+  - bundle: foundation
+  - bundle: git+https://github.com/ramparte/amplifier-bundle-deliberate-development@main#subdirectory=behaviors/planning-mode.yaml
+```
+
+### Pattern 4: Standalone Bundle
+
+**Use case:** Load as complete standalone bundle without composing.
+
+```bash
+amplifier run \
+  --bundle git+https://github.com/ramparte/amplifier-bundle-deliberate-development@main#subdirectory=bundles/with-foundation.yaml
+```
+
+**Result:** Everything included - foundation + methodology + agents + recipes.
+
+---
+
 ## Bundle Contents
 
 ```
 deliberate-development/
-├── bundle.md                    # Main bundle definition
+├── bundle.md                         # Main bundle definition
+├── bundles/
+│   └── with-foundation.yaml          # Standalone complete bundle
 ├── agents/
-│   ├── deliberate-planner.md    # Decomposition-first planning
-│   └── deliberate-implementer.md # Specification-based implementation
+│   ├── deliberate-planner.md         # Decomposition-first planning
+│   ├── deliberate-implementer.md     # Specification-based implementation
+│   ├── deliberate-reviewer.md        # Code quality review
+│   └── deliberate-debugger.md        # Systematic debugging
 ├── behaviors/
-│   ├── planning-mode.yaml       # Planning mode restrictions
-│   └── research-mode.yaml       # Research mode for deep investigation
+│   ├── deliberate-development.yaml   # Main behavior (core capability)
+│   ├── deliberate-awareness.yaml     # Thin discovery pointer
+│   ├── planning-mode.yaml            # Planning context overlay
+│   └── research-mode.yaml            # Research context overlay
 ├── context/
-│   ├── DELIBERATE_PHILOSOPHY.md # Core philosophy document
-│   ├── planning-mode-instructions.md
-│   └── research-mode-instructions.md
+│   ├── DELIBERATE_PHILOSOPHY.md      # Core philosophy (~12KB)
+│   ├── deliberate-awareness.md       # Discovery pointer (~2KB)
+│   ├── planning-mode-instructions.md # Planning workflow
+│   ├── research-mode-instructions.md # Research workflow
+│   ├── REVIEW_PRINCIPLES.md          # Code review principles
+│   └── ISSUE_HANDLING.md             # Systematic debugging guide
 ├── recipes/
-│   ├── deliberate-design.yaml   # Design workflow recipe
-│   └── feature-development.yaml # Full lifecycle recipe
+│   ├── deliberate-design.yaml        # Design workflow recipe
+│   ├── feature-development.yaml      # Full lifecycle recipe
+│   └── ... (7 more recipes)
 └── docs/
-    └── README.md                # This file
+    └── README.md                     # This file
 ```
 
 ## Agents
