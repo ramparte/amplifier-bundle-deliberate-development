@@ -46,6 +46,7 @@ amplifier run --bundle ./deliberate-development
 3. **Validation is implicit** - "Done" means "verified working"
 4. **Leave room for insight** - Space between turns lets ideas emerge
 5. **Generalize when patterns appear** - Look for "what else" opportunities
+6. **Systematic research** - Brainstorm FIRST with multiple agents, research SECOND. Organize by topic, iterate deeply, spend tokens liberally
 
 ## Bundle Contents
 
@@ -56,10 +57,12 @@ deliberate-development/
 │   ├── deliberate-planner.md    # Decomposition-first planning
 │   └── deliberate-implementer.md # Specification-based implementation
 ├── behaviors/
-│   └── planning-mode.yaml       # Planning mode restrictions
+│   ├── planning-mode.yaml       # Planning mode restrictions
+│   └── research-mode.yaml       # Research mode for deep investigation
 ├── context/
 │   ├── DELIBERATE_PHILOSOPHY.md # Core philosophy document
-│   └── planning-mode-instructions.md
+│   ├── planning-mode-instructions.md
+│   └── research-mode-instructions.md
 ├── recipes/
 │   ├── deliberate-design.yaml   # Design workflow recipe
 │   └── feature-development.yaml # Full lifecycle recipe
@@ -98,6 +101,26 @@ The review agent that applies structural prevention principles:
 - Applies "5 Whys" analysis for root cause assessment
 - Prefers structural prevention over runtime detection
 - Generates actionable recommendations
+
+## Modes
+
+### Planning Mode
+
+Restricts tool usage to ensure thorough decomposition before implementation:
+- Read-only operations allowed (read_file, grep, glob, web_fetch)
+- Write operations blocked until planning complete
+- 4-5 turns of analysis before implementation
+- Creates clear specifications for handoff
+
+### Research Mode
+
+Optimized for comprehensive investigation with token-liberal exploration:
+- Brainstorm FIRST with multiple agents, research SECOND
+- Systematic organization: one document per topic
+- Parallel research streams for efficiency
+- Iterative deepening: read findings, brainstorm MORE, research MORE
+- Success metric: "You WIN by overwhelming with useful content"
+- Time freedom: work until budget exhausted
 
 ## Recipes
 

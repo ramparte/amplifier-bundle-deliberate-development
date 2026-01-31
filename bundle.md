@@ -1,14 +1,15 @@
 ---
 bundle:
   name: deliberate-development
-  version: 1.1.0
-  description: Deliberate development workflow - decomposition-first thinking, ephemeral workspaces, and validation-implicit implementation
+  version: 1.2.0
+  description: Deliberate development workflow - decomposition-first thinking, ephemeral workspaces, validation-implicit implementation, and systematic research
 
 includes:
   # NOTE: Foundation include removed - this bundle is meant for composition
   # into bundles that already have foundation (like amplifier-dev)
-  # Planning mode behavior
+  # Mode behaviors
   - bundle: deliberate-development:behaviors/planning-mode
+  - bundle: deliberate-development:behaviors/research-mode
 
 agents:
   include:
@@ -39,6 +40,9 @@ Every implementation includes its validation criteria. Success is measurable.
 
 **4. Reflection Over Reaction**
 Pause, assess, then act. Systematic thinking beats reactive coding.
+
+**5. Systematic Research**
+When exploring new domains, brainstorm FIRST with multiple agents, then research SECOND. Organize findings by topic, iterate deeply, and spend tokens liberally until time/budget exhausted. You WIN by overwhelming with useful content.
 
 ---
 

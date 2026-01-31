@@ -1,0 +1,36 @@
+bundle:
+  name: behavior-research-mode
+  version: 1.0.0
+  description: Research mode behavior - optimized for comprehensive investigation with token-liberal exploration
+
+# Context injection when research mode is active
+context:
+  include:
+    - deliberate-development:context/research-mode-instructions.md
+
+# Note: This behavior defines the CONCEPT of research mode.
+# Actual mode switching would require a hook implementation.
+# For now, this provides the context and patterns for research-focused work.
+
+# The research mode concept:
+# - Visual indicator: [research] > prompt
+# - Token philosophy: spend liberally, go deep
+# - Multi-agent engagement: brainstorm with diverse perspectives
+# - Iterative expansion: multiple rounds until exhausted
+# - Organization: topic per document
+# - Success metric: overwhelming useful content
+
+# Research mode characteristics:
+# - Brainstorm FIRST (multi-agent), research SECOND
+# - Systematic organization (working dir, topic docs)
+# - Parallel research streams (separate sessions per topic)
+# - Iterative deepening (read findings, brainstorm MORE, research MORE)
+# - Time freedom: work until budget exhausted
+# - Clear success: "You WIN if you can overwhelm me with useful content"
+
+# Future hook implementation would:
+# 1. Set research mode flag
+# 2. Inject research-specific instructions
+# 3. Enable token-liberal behavior
+# 4. Support multi-round iteration tracking
+# 5. Provide visual indicator in prompt

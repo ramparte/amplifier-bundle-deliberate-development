@@ -185,6 +185,92 @@ When faced with implementation choices:
 - Long-term notes (use proper documentation)
 - Reusable tools (extract to proper packages)
 
+## Deep Research and Investigation
+
+When exploring new domains, technologies, or architectural possibilities:
+
+### The Systematic Research Pattern
+
+**1. Brainstorm First, Research Second**
+- Don't jump straight to web searches
+- Engage multiple agents to brainstorm what COULD be investigated
+- List possibilities informed by your architecture and capabilities
+- Then systematically research each item
+
+**2. Multi-Agent Collaboration**
+- Get all relevant agents in on the brainstorm
+- Different perspectives reveal different opportunities
+- "What would be interesting from UX? From technical? From capability?"
+- Collective intelligence beats single-agent thinking
+
+**3. Systematic Organization**
+- Each research topic gets its own document
+- Create a working directory for the investigation
+- Separate findings allow independent review and synthesis later
+- Structure enables iterative deepening
+
+**4. Iterative Expansion**
+- First pass: research the obvious topics
+- Second pass: read through findings, brainstorm MORE ideas
+- Third pass: research those new ideas
+- Continue until time/budget exhausted
+- "Don't limit yourself to one round"
+
+**5. Token Budget Freedom**
+- When given permission to spend tokens liberally, DO IT
+- More agents, more research, more rounds = better outcomes
+- "SPEND TOKENS, LOTS OF THEM" means go deep
+- The longer you work, the more value you create
+
+**6. Clear Success Criteria**
+- "You WIN if you can overwhelm me with useful content"
+- Volume of high-quality findings is the goal
+- Comprehensive beats quick when research is the task
+- Time investment in research pays dividends in implementation
+
+### Research Workflow
+
+```
+┌──────────────────────────────────────────────────────────┐
+│  1. UNDERSTAND THE ARCHITECTURE                          │
+│     What are the components? How do they relate?         │
+│     What are the constraints and strengths?              │
+├──────────────────────────────────────────────────────────┤
+│  2. BRAINSTORM POSSIBILITIES                             │
+│     Multi-agent brainstorm of what COULD be researched   │
+│     Collect ideas from UX, technical, capability angles  │
+├──────────────────────────────────────────────────────────┤
+│  3. ORGANIZE AND STRUCTURE                               │
+│     Create working directory                             │
+│     List all topics to investigate                       │
+│     Each topic gets its own document                     │
+├──────────────────────────────────────────────────────────┤
+│  4. SYSTEMATIC RESEARCH                                  │
+│     Kick off separate web research for EACH topic       │
+│     Write findings to separate docs                      │
+│     Maintain parallel research streams                   │
+├──────────────────────────────────────────────────────────┤
+│  5. ITERATIVE DEEPENING                                  │
+│     Review all findings                                  │
+│     Brainstorm MORE topics based on learnings            │
+│     Research those new topics                            │
+│     Continue until time/tokens exhausted                 │
+└──────────────────────────────────────────────────────────┘
+```
+
+### Research vs Implementation Modes
+
+| Aspect | Implementation | Research |
+|--------|---------------|----------|
+| **Token Budget** | Conservative, focused | Liberal, expansive |
+| **Iterations** | 4-5 turns then execute | Many rounds, go deeper |
+| **Success** | Working code | Comprehensive findings |
+| **Organization** | Single workspace | Topic-per-document |
+| **Agents** | Focused delegation | Multi-agent brainstorm |
+| **Stopping** | When task complete | When time/budget exhausted |
+
+**Key Insight:** Research and implementation have DIFFERENT optimization criteria. Research rewards depth and breadth; implementation rewards focus and clarity.
+
 ## Remember
 
 > "It's easier to add complexity later than to remove it."
@@ -192,11 +278,23 @@ When faced with implementation choices:
 > "Code you don't write has no bugs."
 > 
 > "The best design is often the simplest."
+> 
+> "When researching: spend tokens, engage agents, go DEEP."
+> 
+> "You WIN by overwhelming with useful content, not by finishing quickly."
 
-Deliberate development is about **intentional constraint**:
+Deliberate development is about **intentional constraint** for implementation and **intentional expansion** for research:
+
+**For Implementation:**
 - Constrain scope to enable depth
 - Constrain session length to force clarity  
 - Constrain validation to be implicit
 - Constrain workspaces to be ephemeral
 
-These constraints paradoxically enable more ambitious, more capable, more reliable outcomes.
+**For Research:**
+- Expand exploration to find opportunities
+- Expand iteration to deepen understanding
+- Expand agent engagement for diverse perspectives
+- Expand time investment until resources exhausted
+
+These dual approaches paradoxically enable more ambitious, more capable, more reliable outcomes.
